@@ -1,0 +1,107 @@
+enabled: true
+use-vault-economy: false
+
+categories:
+  items:
+    name: '&e&lItems'
+    slot: 10
+    icon: CHEST
+    enabled: true
+    lore:
+      - '&7Purchase various items'
+      - '&7with your AFK coins'
+      - ''
+      - '&eClick to browse!'
+  
+  permissions:
+    name: '&b&lPermissions'
+    slot: 12
+    icon: PAPER
+    enabled: true
+    lore:
+      - '&7Buy temporary or permanent'
+      - '&7permissions'
+      - ''
+      - '&eClick to browse!'
+  
+  commands:
+    name: '&a&lCommands'
+    slot: 14
+    icon: COMMAND_BLOCK
+    enabled: true
+    lore:
+      - '&7Execute special commands'
+      - '&7with your coins'
+      - ''
+      - '&eClick to browse!'
+  
+  boosters:
+    name: '&d&lBoosters'
+    slot: 16
+    icon: BEACON
+    enabled: true
+    lore:
+      - '&7Boost your AFK rewards'
+      - '&7for limited time'
+      - ''
+      - '&eClick to browse!'
+  
+  ranks:
+    name: '&6&lRanks'
+    slot: 28
+    icon: DIAMOND
+    enabled: true
+    lore:
+      - '&7Purchase rank upgrades'
+      - '&7and unlock perks'
+      - ''
+      - '&eClick to browse!'
+  
+  cosmetics:
+    name: '&5&lCosmetics'
+    slot: 30
+    icon: LEATHER_CHESTPLATE
+    enabled: true
+    lore:
+      - '&7Customize your appearance'
+      - '&7with cosmetic items'
+      - ''
+      - '&eClick to browse!'
+  
+  special:
+    name: '&c&lSpecial Items'
+    slot: 32
+    icon: NETHER_STAR
+    enabled: true
+    lore:
+      - '&7Exclusive and rare items'
+      - '&7for dedicated players'
+      - ''
+      - '&eClick to browse!'
+  
+  bundles:
+    name: '&9&lBundles'
+    slot: 34
+    icon: BUNDLE
+    enabled: true
+    lore:
+      - '&7Get more value with'
+      - '&7item bundles'
+      - ''
+      - '&eClick to browse!'
+
+settings:
+  title: '&6&lAFK Shop'
+  rows: 6
+  fill-empty-slots: true
+  fill-material: BLACK_STAINED_GLASS_PANE
+  back-button:
+    enabled: true
+    slot: 49
+    material: ARROW
+    name: '&c&lBack'
+  close-button:
+    enabled: true
+    slot: 53
+    material: BARRIER
+    name: '&c&lClose'

@@ -1,0 +1,122 @@
+rank_upgrade_2:
+  category: ranks
+  slot: 10
+  material: IRON_INGOT
+  name: '&a&lRank: Regular'
+  lore:
+    - '&7Upgrade to Regular rank'
+    - ''
+    - '&7Perks:'
+    - '&8• &e+10% coin bonus'
+    - '&8• &eAccess to /afkshop'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - ''
+    - '&aClick to purchase!'
+  price: 5000
+  type: RANK
+  give: '2'
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 1
+  enabled: true
+
+rank_upgrade_3:
+  category: ranks
+  slot: 11
+  material: GOLD_INGOT
+  name: '&b&lRank: Experienced'
+  lore:
+    - '&7Upgrade to Experienced rank'
+    - ''
+    - '&7Perks:'
+    - '&8• &e+25% coin bonus'
+    - '&8• &eSpecial shop items'
+    - '&8• &eDaily rewards boost'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - ''
+    - '&aClick to purchase!'
+  price: 15000
+  type: RANK
+  give: '3'
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 2
+  enabled: true
+
+rank_upgrade_4:
+  category: ranks
+  slot: 12
+  material: DIAMOND
+  name: '&5&lRank: Expert'
+  lore:
+    - '&7Upgrade to Expert rank'
+    - ''
+    - '&7Perks:'
+    - '&8• &e+50% coin bonus'
+    - '&8• &eDaily reward bonus'
+    - '&8• &eExclusive commands'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - ''
+    - '&aClick to purchase!'
+  price: 50000
+  type: RANK
+  give: '4'
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 3
+  enabled: true
+
+rank_upgrade_5:
+  category: ranks
+  slot: 13
+  material: EMERALD
+  name: '&6&lRank: Master'
+  lore:
+    - '&7Upgrade to Master rank'
+    - ''
+    - '&7Perks:'
+    - '&8• &e+100% coin bonus'
+    - '&8• &eExclusive shop access'
+    - '&8• &eFree weekly booster'
+    - '&8• &eCustom AFK room'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - ''
+    - '&aClick to purchase!'
+  price: 150000
+  type: RANK
+  give: '5'
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 4
+  enabled: true
+
+rank_upgrade_6:
+  category: ranks
+  slot: 14
+  material: NETHER_STAR
+  name: '&c&l&kL&r &c&lLegend &c&l&kL'
+  lore:
+    - '&7Upgrade to Legend rank'
+    - ''
+    - '&7Perks:'
+    - '&8• &e+200% coin bonus'
+    - '&8• &eAll exclusive features'
+    - '&8• &eCustom AFK room'
+    - '&8• &eSpecial particle effects'
+    - '&8• &ePriority support'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - ''
+    - '&c&lULTIMATE RANK!'
+    - '&aClick to purchase!'
+  price: 500000
+  type: RANK
+  give: '6'
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 5
+  enabled: true

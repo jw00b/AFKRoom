@@ -1,0 +1,92 @@
+common_booster:
+  category: boosters
+  slot: 10
+  material: SUGAR
+  name: '&a&lCommon Booster'
+  lore:
+    - '&7Increase AFK rewards'
+    - '&7by &e1.5x &7for 30 minutes'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - '&eMultiplier: &a1.5x'
+    - '&eDuration: &a30 minutes'
+    - ''
+    - '&aClick to purchase!'
+  price: 1000
+  type: BOOSTER
+  booster-type: COMMON
+  duration-hours: 0
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 1
+  enabled: true
+
+rare_booster:
+  category: boosters
+  slot: 11
+  material: GLOWSTONE_DUST
+  name: '&b&lRare Booster'
+  lore:
+    - '&7Increase AFK rewards'
+    - '&7by &e2.0x &7for 1 hour'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - '&eMultiplier: &b2.0x'
+    - '&eDuration: &a1 hour'
+    - ''
+    - '&aClick to purchase!'
+  price: 2500
+  type: BOOSTER
+  booster-type: RARE
+  duration-hours: 1
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 2
+  enabled: true
+
+epic_booster:
+  category: boosters
+  slot: 12
+  material: BLAZE_POWDER
+  name: '&5&lEpic Booster'
+  lore:
+    - '&7Increase AFK rewards'
+    - '&7by &e3.0x &7for 2 hours'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - '&eMultiplier: &53.0x'
+    - '&eDuration: &a2 hours'
+    - ''
+    - '&aClick to purchase!'
+  price: 5000
+  type: BOOSTER
+  booster-type: EPIC
+  duration-hours: 2
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 3
+  enabled: true
+
+legendary_booster:
+  category: boosters
+  slot: 13
+  material: NETHER_STAR
+  name: '&6&lLegendary Booster'
+  lore:
+    - '&7Increase AFK rewards'
+    - '&7by &e5.0x &7for 3 hours'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - '&eMultiplier: &65.0x'
+    - '&eDuration: &a3 hours'
+    - ''
+    - '&c&lLIMITED STOCK!'
+    - '&aClick to purchase!'
+  price: 10000
+  type: BOOSTER
+  booster-type: LEGENDARY
+  duration-hours: 3
+  stock: 5
+  cooldown-seconds: 0
+  required-rank: 4
+  enabled: true

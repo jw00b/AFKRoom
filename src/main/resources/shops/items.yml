@@ -1,0 +1,143 @@
+diamond_sword:
+  category: items
+  slot: 10
+  material: DIAMOND_SWORD
+  name: '&b&lDiamond Sword'
+  lore:
+    - '&7A sharp diamond sword'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - '&eStock: &a{stock}'
+    - ''
+    - '&aClick to purchase!'
+  price: 500
+  type: ITEM
+  give: DIAMOND_SWORD
+  amount: 1
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 1
+  enabled: true
+
+golden_apple:
+  category: items
+  slot: 11
+  material: GOLDEN_APPLE
+  name: '&6&lGolden Apple'
+  lore:
+    - '&7Restore your health'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - ''
+    - '&aClick to purchase!'
+  price: 100
+  type: ITEM
+  give: GOLDEN_APPLE
+  amount: 5
+  stock: -1
+  cooldown-seconds: 60
+  required-rank: 1
+  enabled: true
+
+ender_pearl:
+  category: items
+  slot: 12
+  material: ENDER_PEARL
+  name: '&5&lEnder Pearl Pack'
+  lore:
+    - '&7Teleport anywhere'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - '&eAmount: &a16 pearls'
+    - ''
+    - '&aClick to purchase!'
+  price: 300
+  type: ITEM
+  give: ENDER_PEARL
+  amount: 16
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 2
+  enabled: true
+
+experience_bottle:
+  category: items
+  slot: 13
+  material: EXPERIENCE_BOTTLE
+  name: '&a&lXP Bottles'
+  lore:
+    - '&7Gain experience points'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - '&eAmount: &a32 bottles'
+    - ''
+    - '&aClick to purchase!'
+  price: 250
+  type: ITEM
+  give: EXPERIENCE_BOTTLE
+  amount: 32
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 1
+  enabled: true
+
+diamond_block:
+  category: items
+  slot: 14
+  material: DIAMOND_BLOCK
+  name: '&b&lDiamond Block'
+  lore:
+    - '&7Valuable diamond block'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - ''
+    - '&aClick to purchase!'
+  price: 1000
+  type: ITEM
+  give: DIAMOND_BLOCK
+  amount: 1
+  stock: 50
+  cooldown-seconds: 300
+  required-rank: 3
+  enabled: true
+
+emerald_block:
+  category: items
+  slot: 15
+  material: EMERALD_BLOCK
+  name: '&a&lEmerald Block'
+  lore:
+    - '&7Precious emerald block'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - ''
+    - '&aClick to purchase!'
+  price: 1500
+  type: ITEM
+  give: EMERALD_BLOCK
+  amount: 1
+  stock: 30
+  cooldown-seconds: 300
+  required-rank: 4
+  enabled: true
+
+netherite_ingot:
+  category: items
+  slot: 16
+  material: NETHERITE_INGOT
+  name: '&4&lNetherite Ingot'
+  lore:
+    - '&7Rare netherite ingot'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - ''
+    - '&cLimited stock!'
+    - '&aClick to purchase!'
+  price: 5000
+  type: ITEM
+  give: NETHERITE_INGOT
+  amount: 1
+  stock: 10
+  cooldown-seconds: 600
+  required-rank: 5
+  enabled: true

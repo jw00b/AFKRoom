@@ -1,0 +1,109 @@
+fly_1hour:
+  category: permissions
+  slot: 10
+  material: FEATHER
+  name: '&b&lFly Permission (1 Hour)'
+  lore:
+    - '&7Gain the ability to fly'
+    - '&7for 1 hour'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - '&eDuration: &a1 hour'
+    - ''
+    - '&aClick to purchase!'
+  price: 500
+  type: PERMISSION
+  permission: essentials.fly
+  duration-hours: 1
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 2
+  enabled: true
+
+fly_24hours:
+  category: permissions
+  slot: 11
+  material: ELYTRA
+  name: '&b&lFly Permission (24 Hours)'
+  lore:
+    - '&7Gain the ability to fly'
+    - '&7for 24 hours'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - '&eDuration: &a24 hours'
+    - ''
+    - '&aClick to purchase!'
+  price: 3000
+  type: PERMISSION
+  permission: essentials.fly
+  duration-hours: 24
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 3
+  enabled: true
+
+fly_permanent:
+  category: permissions
+  slot: 12
+  material: DRAGON_HEAD
+  name: '&b&lFly Permission (Permanent)'
+  lore:
+    - '&7Gain the ability to fly'
+    - '&7permanently'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - '&eDuration: &aPermanent'
+    - ''
+    - '&aClick to purchase!'
+  price: 15000
+  type: PERMISSION
+  permission: essentials.fly
+  duration-hours: 0
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 5
+  enabled: true
+
+gamemode_creative:
+  category: permissions
+  slot: 13
+  material: GRASS_BLOCK
+  name: '&e&lCreative Mode (1 Hour)'
+  lore:
+    - '&7Access creative mode'
+    - '&7for 1 hour'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - '&eDuration: &a1 hour'
+    - ''
+    - '&aClick to purchase!'
+  price: 1000
+  type: PERMISSION
+  permission: essentials.gamemode.creative
+  duration-hours: 1
+  stock: -1
+  cooldown-seconds: 3600
+  required-rank: 4
+  enabled: true
+
+god_mode:
+  category: permissions
+  slot: 14
+  material: TOTEM_OF_UNDYING
+  name: '&6&lGod Mode (30 Minutes)'
+  lore:
+    - '&7Become invincible'
+    - '&7for 30 minutes'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - '&eDuration: &a30 minutes'
+    - ''
+    - '&aClick to purchase!'
+  price: 800
+  type: PERMISSION
+  permission: essentials.god
+  duration-hours: 0
+  stock: -1
+  cooldown-seconds: 1800
+  required-rank: 3
+  enabled: true

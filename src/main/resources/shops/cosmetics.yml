@@ -1,0 +1,87 @@
+particle_hearts:
+  category: cosmetics
+  slot: 10
+  material: RED_DYE
+  name: '&c&lHeart Particles'
+  lore:
+    - '&7Spawn heart particles'
+    - '&7around you'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - '&eDuration: &a1 hour'
+    - ''
+    - '&aClick to purchase!'
+  price: 500
+  type: COMMAND
+  commands:
+    - 'particle heart {player} 3600'
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 2
+  enabled: true
+
+particle_flames:
+  category: cosmetics
+  slot: 11
+  material: BLAZE_POWDER
+  name: '&6&lFlame Particles'
+  lore:
+    - '&7Spawn flame particles'
+    - '&7around you'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - '&eDuration: &a1 hour'
+    - ''
+    - '&aClick to purchase!'
+  price: 500
+  type: COMMAND
+  commands:
+    - 'particle flame {player} 3600'
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 2
+  enabled: true
+
+colored_name:
+  category: cosmetics
+  slot: 12
+  material: NAME_TAG
+  name: '&b&lColored Name (24h)'
+  lore:
+    - '&7Get a colored name'
+    - '&7for 24 hours'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - '&eDuration: &a24 hours'
+    - ''
+    - '&aClick to purchase!'
+  price: 2000
+  type: PERMISSION
+  permission: essentials.nick.color
+  duration-hours: 24
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 3
+  enabled: true
+
+custom_prefix:
+  category: cosmetics
+  slot: 13
+  material: PAPER
+  name: '&e&lCustom Prefix (7 days)'
+  lore:
+    - '&7Set a custom prefix'
+    - '&7for 7 days'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - '&eDuration: &a7 days'
+    - ''
+    - '&aClick to purchase!'
+  price: 5000
+  type: COMMAND
+  commands:
+    - 'prefix {player} custom 168'
+  stock: -1
+  cooldown-seconds: 0
+  required-rank: 4
+  enabled: true

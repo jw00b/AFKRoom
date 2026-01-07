@@ -1,0 +1,106 @@
+heal:
+  category: commands
+  slot: 10
+  material: POTION
+  name: '&c&lHeal'
+  lore:
+    - '&7Restore your health'
+    - '&7and hunger instantly'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - ''
+    - '&aClick to purchase!'
+  price: 50
+  type: COMMAND
+  commands:
+    - 'heal {player}'
+    - 'feed {player}'
+  stock: -1
+  cooldown-seconds: 300
+  required-rank: 1
+  enabled: true
+
+repair_all:
+  category: commands
+  slot: 11
+  material: ANVIL
+  name: '&b&lRepair All Items'
+  lore:
+    - '&7Repair all items'
+    - '&7in your inventory'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - ''
+    - '&aClick to purchase!'
+  price: 200
+  type: COMMAND
+  commands:
+    - 'repair all {player}'
+  stock: -1
+  cooldown-seconds: 600
+  required-rank: 2
+  enabled: true
+
+clear_inventory:
+  category: commands
+  slot: 12
+  material: LAVA_BUCKET
+  name: '&c&lClear Inventory'
+  lore:
+    - '&7Clear your entire'
+    - '&7inventory'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - ''
+    - '&c&lWARNING: Cannot be undone!'
+    - '&aClick to purchase!'
+  price: 10
+  type: COMMAND
+  commands:
+    - 'clear {player}'
+  stock: -1
+  cooldown-seconds: 60
+  required-rank: 1
+  enabled: true
+
+random_teleport:
+  category: commands
+  slot: 13
+  material: COMPASS
+  name: '&5&lRandom Teleport'
+  lore:
+    - '&7Teleport to a random'
+    - '&7location in the world'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - ''
+    - '&aClick to purchase!'
+  price: 100
+  type: COMMAND
+  commands:
+    - 'rtp {player}'
+  stock: -1
+  cooldown-seconds: 1800
+  required-rank: 2
+  enabled: true
+
+spawn_firework:
+  category: commands
+  slot: 14
+  material: FIREWORK_ROCKET
+  name: '&6&lFirework Show'
+  lore:
+    - '&7Spawn a beautiful'
+    - '&7firework display'
+    - ''
+    - '&ePrice: &6{price} coins'
+    - ''
+    - '&aClick to purchase!'
+  price: 75
+  type: COMMAND
+  commands:
+    - 'firework {player}'
+  stock: -1
+  cooldown-seconds: 120
+  required-rank: 1
+  enabled: true

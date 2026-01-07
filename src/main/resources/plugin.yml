@@ -1,0 +1,66 @@
+name: AFKRoom
+version: 2.0.0
+main: ir.JWOOB.afkroom.AFKRoomPlugin
+api-version: '1.20'
+folia-supported: true
+authors: [JWOOB]
+description: Advanced AFK Room system with economy, ranks, quests, and more
+website: https://jwoob.ir
+softdepend: [PlaceholderAPI, Vault]
+
+commands:
+  afkshop:
+    description: Open the AFK coin shop
+    permission: afk.use
+    aliases: [ashop, afks]
+  afk:
+    description: AFK admin commands
+    permission: afk.admin
+    usage: /afk <reload|coins|set|reset|stats|top>
+  afkrank:
+    description: View your AFK rank
+    permission: afk.use
+    aliases: [arank]
+  afkquest:
+    description: View AFK quests
+    permission: afk.use
+    aliases: [aquest]
+  afkboost:
+    description: Manage AFK boosters
+    permission: afk.use
+    aliases: [aboost]
+  afkconfig:
+    description: Manage configuration in-game
+    permission: afk.admin
+    aliases: [acfg]
+  afkdaily:
+    description: Claim daily rewards
+    permission: afk.use
+    aliases: [adaily]
+  afkleaderboard:
+    description: View AFK leaderboard
+    permission: afk.use
+    aliases: [afktop, atop]
+
+permissions:
+  afk.use:
+    description: Use AFK features and shop
+    default: true
+  afk.admin:
+    description: Admin commands
+    default: op
+  afk.bypass:
+    description: Bypass AFK reward limits
+    default: false
+  afk.vip:
+    description: VIP benefits
+    default: false
+  afk.premium:
+    description: Premium benefits
+    default: false
+  afk.booster.use:
+    description: Use boosters
+    default: true
+  afk.booster.stack:
+    description: Stack multiple boosters
+    default: op
