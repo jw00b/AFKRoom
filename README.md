@@ -80,44 +80,271 @@ All systems are **fully modular** and can be enabled or disabled independently.
 ### config.yml
 
 ```yml
-afk:
-  detect-after-seconds: 60
-  max-afk-minutes: 180
-  auto-afk: true
-  anti-abuse:
-    enabled: true
-    rotation-check: true
-    movement-threshold: 0.2
-    max-warnings: 3
-    kick-on-abuse: true
-
-rewards:
-  coins-per-minute: 10
-  continuous:
-    enabled: true
-    interval-minutes: 30
-    reward-type: BOTH
-    coins: 250
-    commands:
-      - "give %player% diamond 1"
-
-multipliers:
-  rank:
-    default: 1.0
-    iron: 1.2
-    gold: 1.5
-    diamond: 2.0
-  vip: 1.5
-  premium: 2.0
-
 database:
-  type: sqlite
+  type: SQLITE
   mysql:
     host: localhost
     port: 3306
     database: afkroom
-    user: root
+    username: root
     password: password
+    pool-size: 10
+  sqlite:
+    file: afkdata.db
+
+afk:
+  detection:
+    enabled: true
+    idle-time-seconds: 300
+    check-interval-ticks: 40
+    movement-threshold: 0.1
+    rotation-spam-threshold: 5
+    rotation-window-seconds: 30
+    auto-afk-enabled: true
+  
+  rewards:
+    enabled: true
+    base-coins-per-minute: 10
+    max-afk-duration-minutes: 120
+    stop-on-abuse: true
+    vip-multiplier: 1.5
+    premium-multiplier: 2.0
+    party-bonus-enabled: true
+    party-bonus-per-member: 0.1
+  
+  room:
+    enabled: true
+    world-name: world
+    location:
+      x: 0
+      y: 100
+      z: 0
+      yaw: 0
+      pitch: 0
+    enable-godmode: true
+    freeze-inventory: true
+    disable-hunger: true
+    disable-damage: true
+    clear-effects-on-enter: true
+    return-to-previous-location: true
+  
+  anti-abuse:
+    enabled: true
+    max-rotation-changes: 15
+    detection-window-seconds: 60
+    kick-on-repeated-abuse: true
+    abuse-threshold: 3
+    log-suspicious-activity: true
+
+ranks:
+  enabled: true
+  update-interval-minutes: 5
+  levels:
+    1:
+      name: '&7Beginner'
+      required-time-hours: 0
+      coin-multiplier: 1.0
+      perks:
+        - 'Basic AFK rewards'
+    2:
+      name: '&aRegular'
+      required-time-hours: 10
+      coin-multiplier: 1.1
+      perks:
+        - 'Basic AFK rewards'
+        - '+10% coin bonus'
+    3:
+      name: '&bExperienced'
+      required-time-hours: 50
+      coin-multiplier: 1.25
+      perks:
+        - '+25% coin bonus'
+        - 'Access to special shop items'
+    4:
+      name: '&5Expert'
+      required-time-hours: 100
+      coin-multiplier: 1.5
+      perks:
+        - '+50% coin bonus'
+        - 'Daily reward bonus'
+    5:
+      name: '&6Master'
+      required-time-hours: 250
+      coin-multiplier: 2.0
+      perks:
+        - '+100% coin bonus'
+        - 'Exclusive shop access'
+        - 'Free weekly booster'
+    6:
+      name: '&c&lLegend'
+      required-time-hours: 500
+      coin-multiplier: 3.0
+      perks:
+        - '+200% coin bonus'
+        - 'All exclusive features'
+        - 'Custom AFK room'
+
+boosters:
+  enabled: true
+  max-active-per-player: 3
+  allow-stacking: false
+  types:
+    common:
+      name: '&aCommon Booster'
+      multiplier: 1.5
+      duration-minutes: 30
+      price: 1000
+    rare:
+      name: '&bRare Booster'
+      multiplier: 2.0
+      duration-minutes: 60
+      price: 2500
+    epic:
+      name: '&5Epic Booster'
+      multiplier: 3.0
+      duration-minutes: 120
+      price: 5000
+    legendary:
+      name: '&6&lLegendary Booster'
+      multiplier: 5.0
+      duration-minutes: 180
+      price: 10000
+
+quests:
+  enabled: true
+  reset-interval: DAILY
+  daily-quests:
+    afk_1hour:
+      name: 'AFK for 1 hour'
+      description: 'Stay AFK for 60 minutes'
+      type: AFK_TIME
+      target: 60
+      reward-coins: 500
+      reward-commands:
+        - 'give {player} diamond 1'
+    earn_500coins:
+      name: 'Earn 500 coins'
+      description: 'Earn 500 AFK coins'
+      type: EARN_COINS
+      target: 500
+      reward-coins: 100
+    shop_purchase:
+      name: 'Make a purchase'
+      description: 'Buy something from the shop'
+      type: SHOP_PURCHASE
+      target: 1
+      reward-coins: 200
+
+daily-rewards:
+  enabled: true
+  reset-hour: 0
+  streak-bonus-enabled: true
+  rewards:
+    day1:
+      coins: 100
+      commands:
+        - 'give {player} diamond 1'
+    day2:
+      coins: 150
+      commands:
+        - 'give {player} diamond 2'
+    day3:
+      coins: 200
+      commands:
+        - 'give {player} emerald 1'
+    day4:
+      coins: 300
+      commands:
+        - 'give {player} diamond 3'
+    day5:
+      coins: 400
+      commands:
+        - 'give {player} emerald 2'
+    day6:
+      coins: 500
+      commands:
+        - 'give {player} diamond 5'
+    day7:
+      coins: 1000
+      commands:
+        - 'give {player} diamond 10'
+        - 'give {player} emerald 5'
+
+leaderboard:
+  enabled: true
+  update-interval-minutes: 10
+  display-top: 10
+  types:
+    - TOTAL_COINS
+    - TOTAL_TIME
+    - CURRENT_STREAK
+
+party:
+  enabled: true
+  max-members: 5
+  share-rewards: true
+  bonus-per-member: 0.1
+  require-all-afk: false
+
+achievements:
+  enabled: true
+  list:
+    first_afk:
+      name: 'First Time AFK'
+      description: 'Go AFK for the first time'
+      reward-coins: 50
+    afk_10hours:
+      name: 'Dedicated AFKer'
+      description: 'AFK for 10 hours total'
+      reward-coins: 500
+    afk_100hours:
+      name: 'AFK Master'
+      description: 'AFK for 100 hours total'
+      reward-coins: 5000
+    millionaire:
+      name: 'Millionaire'
+      description: 'Earn 1,000,000 AFK coins'
+      reward-coins: 10000
+
+auto-sell:
+  enabled: true
+  interval-minutes: 30
+  items:
+    COBBLESTONE:
+      price-per-item: 1
+    DIRT:
+      price-per-item: 1
+    STONE:
+      price-per-item: 2
+
+notifications:
+  enabled: true
+  actionbar-updates: true
+  boss-bar-enabled: true
+  boss-bar-color: YELLOW
+  boss-bar-style: SOLID
+  sound-on-reward: true
+  sound-type: ENTITY_PLAYER_LEVELUP
+
+continuous-rewards:
+  enabled: false
+  required-minutes: 300
+  reward-amount: 5000
+  check-interval-ticks: 1200
+  execute-commands: false
+  commands:
+    - 'give {player} diamond 10'
+
+placeholders:
+  enabled: true
+
+settings:
+  debug-mode: false
+  metrics-enabled: true
+  auto-save-interval-minutes: 5
+  language: en
+  date-format: 'yyyy-MM-dd HH:mm:ss'
+  number-format: '#,###'
 ```
 
 ---
